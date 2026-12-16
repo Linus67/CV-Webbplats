@@ -1,15 +1,13 @@
 /* MAIN */
 
-.hero-main{
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    padding:120px 20px;
-
-    background:#0b1120;
-
+.hero-main {
+    /* min-height: 100vh;  <-- TA BORT DENNA RAD */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 60px;
+    background: #0b1120;
 }
 
 /* HERO CONTENT */

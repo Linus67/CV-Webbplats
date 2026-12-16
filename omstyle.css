@@ -233,6 +233,36 @@
     transform:translateY(-2px);
 }
 
+/* Praktikant section */
+.practice-list{
+    display:grid;
+    gap:12px;
+}
+
+.practice-item{
+    padding:14px;
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:14px;
+    background:rgba(255,255,255,0.02);
+}
+
+.practice-item h5{
+    margin:0 0 5px;
+    color:#e2e8f0;
+    font-size:1rem;
+    font-weight:700;
+}
+
+.practice-meta{
+    margin-bottom:6px;
+    color:#60a5fa !important;
+    font-size:0.9rem;
+}
+
+.practice-item p:last-child{
+    margin-bottom:0;
+}
+
 /* RESPONSIVE */
 
 @media(max-width:900px){

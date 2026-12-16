@@ -1,12 +1,26 @@
 /* GLOBALT */
 
-body{
-    margin:0;
-    padding:0;
-    font-family:Arial, Helvetica, sans-serif;
-    background:#0b1120;
-    color:#e2e8f0;
-    line-height:1.6;
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Ta bort height: 100% härifrån */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b1120;
+    color: #e2e8f0;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Lägg till detta så main alltid fyller utrymmet ner till footern */
+main {
+    flex: 1;
 }
 
 .container-page{
@@ -300,6 +314,7 @@ p {
     line-height:1.6;
     font-weight:500;
 }
+
 
 /* AVAILABILITY STATUS */
 
