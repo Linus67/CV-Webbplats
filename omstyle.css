@@ -202,6 +202,43 @@
     font-size:0.9rem;
 }
 
+/* CERTIFIKAT-KORT */
+.cert-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.cert-badges span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(96, 165, 250, 0.12);
+    border: 1px solid rgba(96, 165, 250, 0.30);
+    border-left: 3px solid #60a5fa; /* Gör att de sticker ut från vanliga kurser */
+    color: #f8fafc;
+    padding: 8px 14px;
+    border-radius: 10px; /* Samma stil som kurskorten */
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: 0.25s ease;
+}
+
+/* En liten bock-ikon före varje certifikat */
+.cert-badges span::before {
+    content: "✓";
+    color: #60a5fa;
+    font-weight: 800;
+    font-size: 0.9rem;
+}
+
+.cert-badges span:hover {
+    border-color: rgba(96, 165, 250, 0.65);
+    background: rgba(96, 165, 250, 0.20);
+    transform: translateY(-2px);
+}
+
 /* BASIC COURSES */
 
 .basic-cert{
@@ -280,18 +317,28 @@
 
 @media (max-width: 768px){
 
-    .cert-tags{
+    .cert-tags,
+    .cert-badges{
         display:flex;
         flex-direction:column;
         gap:8px;
         align-items:stretch;
     }
 
-    .cert-tags span{
+    .cert-tags span,
+    .cert-badges span{
         display:block;
         width:100%;
         text-align:left;
     }
+
+    .cert-badges span::before {
+    content: "✓";
+    color: #60a5fa;
+    font-weight: 800;
+    font-size: 0.9rem;
+    margin-right: 8px; /* Ger alltid mellanrum, även med display: block */
+}
 
 }
 
